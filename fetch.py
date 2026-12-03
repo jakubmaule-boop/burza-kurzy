@@ -175,6 +175,55 @@ if os.path.exists("extra.json") and (now.minute < 15 or os.environ.get("FORCE_EX
     json.dump({"at": res["at"], "count": len(byg), "total": len(extra), "byg": byg}, open("all.json", "w"), sort_keys=True)
     print(f"extra: {len(byg)}/{len(extra)}")
 
+# Statistiky titulů hry (volatilita, trend, změny) jednou za hodinu: podklad pro velikost pozic a hranice ztráty
+def build_stats():
+    import math
+    import yfinance as yf
+    ys = {e["y"]: e["s"] for e in symbols if "y" in e}
+    out = {}
+    tick = list(ys)
+    for i in range(0, len(tick), 120):
+        part = tick[i:i + 120]
+        try:
+            df = yf.download(part, period="6mo", interval="1d", group_by="ticker", progress=False, threads=True, auto_adjust=False)
+        except Exception as e:
+            errors.append(f"stats batch: {e}"); continue
+        for y in part:
+            try:
+                d = (df[y] if len(part) > 1 else df).dropna(subset=["Close"])
+                c, h, l = d["Close"].tolist(), d["High"].tolist(), d["Low"].tolist()
+                if len(c) < 25:
+                    continue
+                r = [(c[k] / c[k - 1] - 1) * 100 for k in range(1, len(c))]
+                last20 = r[-20:]
+                mean = sum(last20) / len(last20)
+                vol20 = math.sqrt(sum((x - mean) ** 2 for x in last20) / (len(last20) - 1))
+                tr = [max(h[k] - l[k], abs(h[k] - c[k - 1]), abs(l[k] - c[k - 1])) / c[k - 1] * 100 for k in range(len(c) - 14, len(c))]
+                sma = lambda n: sum(c[-n:]) / min(n, len(c))
+                chg = lambda n: round((c[-1] / c[-1 - n] - 1) * 100, 2) if len(c) > n else None
+                hi60, lo60 = max(h[-60:]), min(l[-60:])
+                out[ys[y]] = {"close": round(c[-1], 6), "prev": round(c[-2], 6), "d1": chg(1), "d5": chg(5), "d20": chg(20), "d60": chg(60),
+                              "vol20": round(vol20, 2), "atr14": round(sum(tr) / len(tr), 2),
+                              "vsSma20": round((c[-1] / sma(20) - 1) * 100, 2), "vsSma50": round((c[-1] / sma(50) - 1) * 100, 2),
+                              "fromHi60": round((c[-1] / hi60 - 1) * 100, 2), "fromLo60": round((c[-1] / lo60 - 1) * 100, 2),
+                              "day": d.index[-1].strftime("%Y-%m-%d")}
+            except Exception as e:
+                errors.append(f"stats {y}: {e}")
+        time.sleep(2)
+    json.dump({"at": res["at"], "note": "procenta; vol20 = směrodatná odchylka denních změn za 20 dní, atr14 = průměrné denní rozpětí za 14 dní, d1/d5/d20/d60 = změna za 1/5/20/60 obchodních dní",
+               "count": len(out), "s": out}, open("stats.json", "w", encoding="utf-8"), ensure_ascii=False, sort_keys=True)
+    print(f"stats: {len(out)}")
+
+try:
+    old_stats_at = json.load(open("stats.json")).get("at", "")
+except Exception:
+    old_stats_at = ""
+if not old_stats_at or now.minute < 15 or os.environ.get("FORCE_EXTRA"):
+    try:
+        build_stats()
+    except Exception as e:
+        errors.append(f"stats: {e}")
+
 game = {"at": res["at"], "fx": fx,
         "quotes": {k: {"p": v["p"], "at": v["at"], "t": ("PSE" if v["src"] == "pse" else "Yahoo") + " " + v["at"][:16].replace("T", " ") + " UTC"} for k, v in quotes.items()}}
 json.dump(game, open("game_update.json", "w", encoding="utf-8"), ensure_ascii=False, sort_keys=True)

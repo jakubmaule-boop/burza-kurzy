@@ -39,7 +39,7 @@ jobs:
             start=$(date +%s)
             git pull -q --rebase -X theirs || git rebase --abort || true
             python fetch.py || echo "fetch selhal"
-            for f in prices.json game_update.json all.json extra.json extra_log.json; do [ -f "$f" ] && git add "$f"; done
+            for f in prices.json game_update.json all.json extra.json extra_log.json stats.json; do [ -f "$f" ] && git add "$f"; done
             if git commit -qm "kurzy $(date -u +%Y-%m-%dT%H:%MZ)"; then
               git pull -q --rebase -X ours || true
               git push -q || echo "push selhal"
