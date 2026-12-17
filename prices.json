@@ -1,38 +1,98 @@
 {
-"at": "2026-12-17T04:59:06Z",
+"at": "2026-12-17T05:09:35Z",
 "count": 180,
 "errors": [
+"pse prime #0: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/prime-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef763feb560>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse prime #1: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/prime-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef764024920>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse prime #2: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/prime-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef764027290>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse standard #0: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/standard-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef764025130>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse standard #1: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/standard-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef764025430>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse standard #2: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/standard-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef7640258b0>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse start #0: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/start-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef764025ca0>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse start #1: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/start-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef7640261e0>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse start #2: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/start-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef7640267b0>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse missing CEZ",
+"pse missing KOMB",
+"pse missing MONET",
+"pse missing DSPW",
+"pse missing COLT",
+"pse missing ERSTE",
+"pse missing KOFOL",
+"pse missing VIG",
+"pse missing PRIMOCO",
+"pse missing GEVOR",
+"pse missing KARO",
+"pse missing TABAK",
+"pse missing SABF",
+"pse missing E4U",
+"pse missing PEN",
+"pse missing PILUL",
+"pse missing BEZVA",
+"pse missing PRABOS",
+"pse missing FIXD",
 "pse missing ATOM",
-"pse missing ATOM"
+"pse missing HARDW",
+"pse missing FILLAM",
+"pse prime #0: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/prime-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef763feb560>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse prime #1: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/prime-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef764024920>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse prime #2: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/prime-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef764027290>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse standard #0: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/standard-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef764025130>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse standard #1: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/standard-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef764025430>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse standard #2: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/standard-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef7640258b0>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse start #0: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/start-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef764025ca0>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse start #1: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/start-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef7640261e0>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse start #2: HTTPSConnectionPool(host='www.pse.cz', port=443): Max retries exceeded with url: /en/market-data/shares/start-market (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pse.cz', port=443) at 0x7ef7640267b0>, 'Connection to www.pse.cz timed out. (connect timeout=30)'))",
+"pse missing CEZ",
+"pse missing KOMB",
+"pse missing MONET",
+"pse missing DSPW",
+"pse missing COLT",
+"pse missing ERSTE",
+"pse missing KOFOL",
+"pse missing VIG",
+"pse missing PRIMOCO",
+"pse missing GEVOR",
+"pse missing KARO",
+"pse missing TABAK",
+"pse missing SABF",
+"pse missing E4U",
+"pse missing PEN",
+"pse missing PILUL",
+"pse missing BEZVA",
+"pse missing PRABOS",
+"pse missing FIXD",
+"pse missing ATOM",
+"pse missing HARDW",
+"pse missing FILLAM"
 ],
 "fx": {
 "CHF": {
-"at": "2026-12-17T04:45:00Z",
-"p": 26.28913142766674
+"at": "2026-12-17T05:00:00Z",
+"p": 26.29616915460935
 },
 "EUR": {
-"at": "2026-12-17T04:45:00Z",
-"p": 24.505446356776
+"at": "2026-12-17T05:00:00Z",
+"p": 24.51500604099422
 },
 "GBP": {
-"at": "2026-12-17T04:45:00Z",
-"p": 29.298256070322594
+"at": "2026-12-17T05:00:00Z",
+"p": 29.309071253635246
 },
 "HKD": {
-"at": "2026-12-17T04:45:00Z",
-"p": 2.9288269780368688
+"at": "2026-12-17T05:00:00Z",
+"p": 2.9303458600332917
 },
 "JPY": {
-"at": "2026-12-17T04:45:00Z",
-"p": 0.14153341489127066
+"at": "2026-12-17T05:00:00Z",
+"p": 0.14160723744761416
 },
 "KRW": {
-"at": "2026-12-17T04:45:00Z",
-"p": 0.01701196827998418
+"at": "2026-12-17T05:00:00Z",
+"p": 0.01702294573865177
 },
 "USD": {
-"at": "2026-12-17T04:45:00Z",
-"p": 22.941999435424805
+"at": "2026-12-17T05:00:00Z",
+"p": 22.953399658203125
 }
 },
 "quotes": {
@@ -187,8 +247,8 @@
 "src": "yahoo"
 },
 "BTC": {
-"at": "2026-12-17T04:45:00Z",
-"p": 44965.08984375,
+"at": "2026-12-17T05:00:00Z",
+"p": 45003.8515625,
 "src": "yahoo"
 },
 "BYD": {
@@ -217,8 +277,8 @@
 "src": "pse"
 },
 "COPPER": {
-"at": "2026-12-17T04:45:00Z",
-"p": 5.416500091552734,
+"at": "2026-12-17T01:30:00Z",
+"p": 5.411499977111816,
 "src": "yahoo"
 },
 "COST": {
@@ -272,8 +332,8 @@
 "src": "yahoo"
 },
 "DOGE": {
-"at": "2026-12-17T04:45:00Z",
-"p": 0.04495999962091446,
+"at": "2026-12-17T05:00:00Z",
+"p": 0.04504000023007393,
 "src": "yahoo"
 },
 "DSPW": {
@@ -302,8 +362,8 @@
 "src": "pse"
 },
 "ETH": {
-"at": "2026-12-17T04:45:00Z",
-"p": 1394.9000244140625,
+"at": "2026-12-17T05:00:00Z",
+"p": 1394.7099609375,
 "src": "yahoo"
 },
 "FCX": {
@@ -342,8 +402,8 @@
 "src": "pse"
 },
 "GOLD": {
-"at": "2026-12-17T04:45:00Z",
-"p": 3695.300048828125,
+"at": "2026-12-17T01:30:00Z",
+"p": 3690.5,
 "src": "yahoo"
 },
 "GOOGL": {
@@ -377,13 +437,13 @@
 "src": "yahoo"
 },
 "HYNIX": {
-"at": "2026-12-17T04:30:00Z",
-"p": 1221000.0,
+"at": "2026-12-17T04:45:00Z",
+"p": 1222000.0,
 "src": "yahoo"
 },
 "HYUNDAI": {
-"at": "2026-12-17T04:30:00Z",
-"p": 261000.0,
+"at": "2026-12-17T04:45:00Z",
+"p": 260750.0,
 "src": "yahoo"
 },
 "IBM": {
@@ -427,8 +487,8 @@
 "src": "pse"
 },
 "KEYENCE": {
-"at": "2026-12-17T04:30:00Z",
-"p": 14985.0,
+"at": "2026-12-17T04:45:00Z",
+"p": 14970.0,
 "src": "yahoo"
 },
 "KO": {
@@ -532,18 +592,18 @@
 "src": "yahoo"
 },
 "MUFG": {
-"at": "2026-12-17T04:30:00Z",
-"p": 2980.5,
+"at": "2026-12-17T04:45:00Z",
+"p": 2983.0,
 "src": "yahoo"
 },
 "N225": {
-"at": "2026-12-17T04:30:00Z",
-"p": 59637.0703125,
+"at": "2026-12-17T04:45:00Z",
+"p": 59603.94921875,
 "src": "yahoo"
 },
 "NATGAS": {
-"at": "2026-12-17T04:45:00Z",
-"p": 3.933000087738037,
+"at": "2026-12-17T01:30:00Z",
+"p": 3.931999921798706,
 "src": "yahoo"
 },
 "NDX": {
@@ -562,8 +622,8 @@
 "src": "yahoo"
 },
 "NINTENDO": {
-"at": "2026-12-17T04:30:00Z",
-"p": 8522.0,
+"at": "2026-12-17T04:45:00Z",
+"p": 8531.0,
 "src": "yahoo"
 },
 "NIO": {
@@ -712,7 +772,7 @@
 "src": "yahoo"
 },
 "SAMSUNG": {
-"at": "2026-12-17T04:30:00Z",
+"at": "2026-12-17T04:45:00Z",
 "p": 177400.0,
 "src": "yahoo"
 },
@@ -742,8 +802,8 @@
 "src": "yahoo"
 },
 "SILVER": {
-"at": "2026-12-17T04:45:00Z",
-"p": 43.04499816894531,
+"at": "2026-12-17T01:30:00Z",
+"p": 42.83000183105469,
 "src": "yahoo"
 },
 "SNOW": {
@@ -757,18 +817,18 @@
 "src": "yahoo"
 },
 "SOFTBANK": {
-"at": "2026-12-17T04:30:00Z",
-"p": 4142.0,
+"at": "2026-12-17T04:45:00Z",
+"p": 4151.0,
 "src": "yahoo"
 },
 "SOL": {
-"at": "2026-12-17T04:45:00Z",
-"p": 55.470001220703125,
+"at": "2026-12-17T05:00:00Z",
+"p": 55.45000076293945,
 "src": "yahoo"
 },
 "SONY": {
-"at": "2026-12-17T04:30:00Z",
-"p": 4054.0,
+"at": "2026-12-17T04:45:00Z",
+"p": 4050.0,
 "src": "yahoo"
 },
 "SPGI": {
@@ -797,8 +857,8 @@
 "src": "pse"
 },
 "TEL": {
-"at": "2026-12-17T04:30:00Z",
-"p": 8542.0,
+"at": "2026-12-17T04:45:00Z",
+"p": 8537.0,
 "src": "yahoo"
 },
 "TENCENT": {
@@ -862,8 +922,8 @@
 "src": "yahoo"
 },
 "UNIQLO": {
-"at": "2026-12-17T04:30:00Z",
-"p": 76010.0,
+"at": "2026-12-17T04:45:00Z",
+"p": 75930.0,
 "src": "yahoo"
 },
 "UNP": {
@@ -908,7 +968,7 @@
 },
 "WTI": {
 "at": "2026-12-17T04:45:00Z",
-"p": 79.93000030517578,
+"p": 79.91999816894531,
 "src": "yahoo"
 },
 "XIAOMI": {
@@ -922,8 +982,8 @@
 "src": "yahoo"
 },
 "XRP": {
-"at": "2026-12-17T04:45:00Z",
-"p": 0.7434999942779541,
+"at": "2026-12-17T05:00:00Z",
+"p": 0.7437999844551086,
 "src": "yahoo"
 },
 "X_MRVL": {
