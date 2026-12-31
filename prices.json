@@ -1,5 +1,5 @@
 {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "count": 180,
 "errors": [
 "pse missing ATOM",
@@ -7,10 +7,6 @@
 "GC=F@query2: HTTP 429 Too Many Requests\r\n",
 "stooq gc.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
 "yahoo missing GOLD (GC=F)",
-"SI=F@query1: HTTP 429 Too Many Requests\r\n",
-"SI=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq si.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
-"yahoo missing SILVER (SI=F)",
 "CL=F@query1: HTTP 429 Too Many Requests\r\n",
 "CL=F@query2: HTTP 429 Too Many Requests\r\n",
 "stooq cl.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
@@ -19,10 +15,6 @@
 "BZ=F@query2: HTTP 429 Too Many Requests\r\n",
 "stooq cb.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
 "yahoo missing BRENT (BZ=F)",
-"NG=F@query1: HTTP 429 Too Many Requests\r\n",
-"NG=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq ng.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
-"yahoo missing NATGAS (NG=F)",
 "HG=F@query1: HTTP 429 Too Many Requests\r\n",
 "HG=F@query2: HTTP 429 Too Many Requests\r\n",
 "stooq hg.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
@@ -32,10 +24,6 @@
 "GC=F@query2: HTTP 429 Too Many Requests\r\n",
 "stooq gc.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
 "yahoo missing GOLD (GC=F)",
-"SI=F@query1: HTTP 429 Too Many Requests\r\n",
-"SI=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq si.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
-"yahoo missing SILVER (SI=F)",
 "CL=F@query1: HTTP 429 Too Many Requests\r\n",
 "CL=F@query2: HTTP 429 Too Many Requests\r\n",
 "stooq cl.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
@@ -44,10 +32,6 @@
 "BZ=F@query2: HTTP 429 Too Many Requests\r\n",
 "stooq cb.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
 "yahoo missing BRENT (BZ=F)",
-"NG=F@query1: HTTP 429 Too Many Requests\r\n",
-"NG=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq ng.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
-"yahoo missing NATGAS (NG=F)",
 "HG=F@query1: HTTP 429 Too Many Requests\r\n",
 "HG=F@query2: HTTP 429 Too Many Requests\r\n",
 "stooq hg.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
@@ -185,7 +169,7 @@
 "src": "yahoo"
 },
 "BEZVA": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 320.0,
 "src": "pse"
 },
@@ -236,7 +220,7 @@
 },
 "BTC": {
 "at": "2026-12-31T23:30:00Z",
-"p": 49169.51953125,
+"p": 49177.7109375,
 "src": "yahoo"
 },
 "BYD": {
@@ -255,12 +239,12 @@
 "src": "yahoo"
 },
 "CEZ": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 1279.0,
 "src": "pse"
 },
 "COLT": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 796.0,
 "src": "pse"
 },
@@ -321,11 +305,11 @@
 },
 "DOGE": {
 "at": "2026-12-31T23:30:00Z",
-"p": 0.04605000093579292,
+"p": 0.04594000056385994,
 "src": "yahoo"
 },
 "DSPW": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 397.5,
 "src": "pse"
 },
@@ -335,7 +319,7 @@
 "src": "yahoo"
 },
 "E4U": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 118.0,
 "src": "pse"
 },
@@ -345,13 +329,13 @@
 "src": "yahoo"
 },
 "ERSTE": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 2617.0,
 "src": "pse"
 },
 "ETH": {
 "at": "2026-12-31T23:30:00Z",
-"p": 1594.7099609375,
+"p": 1593.1500244140625,
 "src": "yahoo"
 },
 "FCX": {
@@ -360,12 +344,12 @@
 "src": "yahoo"
 },
 "FILLAM": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 55.0,
 "src": "pse"
 },
 "FIXD": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 32.0,
 "src": "pse"
 },
@@ -385,7 +369,7 @@
 "src": "yahoo"
 },
 "GEVOR": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 157.0,
 "src": "pse"
 },
@@ -405,7 +389,7 @@
 "src": "yahoo"
 },
 "HARDW": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 8.8,
 "src": "pse"
 },
@@ -470,7 +454,7 @@
 "src": "yahoo"
 },
 "KARO": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 130.0,
 "src": "pse"
 },
@@ -485,12 +469,12 @@
 "src": "yahoo"
 },
 "KOFOL": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 503.0,
 "src": "pse"
 },
 "KOMB": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 1008.0,
 "src": "pse"
 },
@@ -555,7 +539,7 @@
 "src": "yahoo"
 },
 "MONET": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 183.2,
 "src": "pse"
 },
@@ -675,7 +659,7 @@
 "src": "yahoo"
 },
 "PEN": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 4.34,
 "src": "pse"
 },
@@ -695,7 +679,7 @@
 "src": "yahoo"
 },
 "PILUL": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 61.2,
 "src": "pse"
 },
@@ -705,12 +689,12 @@
 "src": "yahoo"
 },
 "PRABOS": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 246.0,
 "src": "pse"
 },
 "PRIMOCO": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 542.0,
 "src": "pse"
 },
@@ -750,7 +734,7 @@
 "src": "yahoo"
 },
 "SABF": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 1140.0,
 "src": "pse"
 },
@@ -790,8 +774,8 @@
 "src": "yahoo"
 },
 "SILVER": {
-"at": "2026-12-31T01:04:58Z",
-"p": 40.34,
+"at": "2026-12-31T21:59:58Z",
+"p": 42.54,
 "src": "yahoo"
 },
 "SNOW": {
@@ -811,7 +795,7 @@
 },
 "SOL": {
 "at": "2026-12-31T23:30:00Z",
-"p": 59.61000061035156,
+"p": 59.54999923706055,
 "src": "yahoo"
 },
 "SONY": {
@@ -840,7 +824,7 @@
 "src": "yahoo"
 },
 "TABAK": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 16800.0,
 "src": "pse"
 },
@@ -930,7 +914,7 @@
 "src": "yahoo"
 },
 "VIG": {
-"at": "2026-12-31T23:32:28Z",
+"at": "2026-12-31T23:42:27Z",
 "p": 2152.0,
 "src": "pse"
 },
@@ -971,7 +955,7 @@
 },
 "XRP": {
 "at": "2026-12-31T23:30:00Z",
-"p": 0.7376999855041504,
+"p": 0.7378000020980835,
 "src": "yahoo"
 },
 "X_MRVL": {
