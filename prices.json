@@ -1,107 +1,107 @@
 {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "count": 180,
 "errors": [
 "pse missing ATOM",
 "GC=F@query1: HTTP 429 Too Many Requests\r\n",
 "GC=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq gc.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=gc.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f2a892152e0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq gc.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=gc.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f8758c38770>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing GOLD (GC=F)",
 "SI=F@query1: HTTP 429 Too Many Requests\r\n",
 "SI=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq si.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=si.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f2a89214590>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq si.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=si.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f8758c3b020>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing SILVER (SI=F)",
 "CL=F@query1: HTTP 429 Too Many Requests\r\n",
 "CL=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq cl.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cl.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f2a89214bf0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq cl.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cl.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f8759d09d90>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing WTI (CL=F)",
 "BZ=F@query1: HTTP 429 Too Many Requests\r\n",
 "BZ=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq cb.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cb.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f2a892154f0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq cb.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cb.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f8759d09e80>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing BRENT (BZ=F)",
 "NG=F@query1: HTTP 429 Too Many Requests\r\n",
 "NG=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq ng.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=ng.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f2a89214290>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq ng.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=ng.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f8759d0a180>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing NATGAS (NG=F)",
 "HG=F@query1: HTTP 429 Too Many Requests\r\n",
 "HG=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq hg.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=hg.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f2a89215580>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq hg.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=hg.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f8759d08b90>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing COPPER (HG=F)",
 "pse missing ATOM",
 "GC=F@query1: HTTP 429 Too Many Requests\r\n",
 "GC=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq gc.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=gc.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f2a892152e0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq gc.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=gc.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f8758c38770>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing GOLD (GC=F)",
 "SI=F@query1: HTTP 429 Too Many Requests\r\n",
 "SI=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq si.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=si.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f2a89214590>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq si.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=si.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f8758c3b020>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing SILVER (SI=F)",
 "CL=F@query1: HTTP 429 Too Many Requests\r\n",
 "CL=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq cl.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cl.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f2a89214bf0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq cl.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cl.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f8759d09d90>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing WTI (CL=F)",
 "BZ=F@query1: HTTP 429 Too Many Requests\r\n",
 "BZ=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq cb.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cb.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f2a892154f0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq cb.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cb.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f8759d09e80>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing BRENT (BZ=F)",
 "NG=F@query1: HTTP 429 Too Many Requests\r\n",
 "NG=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq ng.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=ng.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f2a89214290>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq ng.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=ng.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f8759d0a180>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing NATGAS (NG=F)",
 "HG=F@query1: HTTP 429 Too Many Requests\r\n",
 "HG=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq hg.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=hg.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f2a89215580>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq hg.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=hg.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f8759d08b90>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing COPPER (HG=F)"
 ],
 "fx": {
 "CHF": {
 "at": "2026-12-31T19:00:00Z",
-"p": 26.53014500886978
+"p": 26.536551570358334
 },
 "EUR": {
 "at": "2026-12-31T19:00:00Z",
-"p": 24.459446522353975
+"p": 24.46793267014155
 },
 "GBP": {
 "at": "2026-12-31T19:00:00Z",
-"p": 29.386794752996433
+"p": 29.39910505780137
 },
 "HKD": {
 "at": "2026-12-31T19:00:00Z",
-"p": 2.956776836134663
+"p": 2.957226909550853
 },
 "JPY": {
 "at": "2026-12-31T19:00:00Z",
-"p": 0.14236688454452953
+"p": 0.1423645625718895
 },
 "KRW": {
 "at": "2026-12-31T19:00:00Z",
-"p": 0.017437795137271388
+"p": 0.017435188369008554
 },
 "USD": {
 "at": "2026-12-31T19:00:00Z",
-"p": 23.190000534057617
+"p": 23.195600509643555
 }
 },
 "quotes": {
 "AAPL": {
 "at": "2026-12-31T19:00:00Z",
-"p": 336.42999267578125,
+"p": 336.6199951171875,
 "src": "yahoo"
 },
 "ABBV": {
 "at": "2026-12-31T19:00:00Z",
-"p": 290.7300109863281,
+"p": 291.010009765625,
 "src": "yahoo"
 },
 "ABNB": {
 "at": "2026-12-31T19:00:00Z",
-"p": 177.19000244140625,
+"p": 177.4250030517578,
 "src": "yahoo"
 },
 "ADBE": {
 "at": "2026-12-31T19:00:00Z",
-"p": 201.04010009765625,
+"p": 200.9499969482422,
 "src": "yahoo"
 },
 "AIA": {
@@ -121,22 +121,22 @@
 },
 "AMAT": {
 "at": "2026-12-31T19:00:00Z",
-"p": 284.44000244140625,
+"p": 285.1099853515625,
 "src": "yahoo"
 },
 "AMD": {
 "at": "2026-12-31T19:00:00Z",
-"p": 461.4599914550781,
+"p": 462.6033020019531,
 "src": "yahoo"
 },
 "AMZN": {
 "at": "2026-12-31T19:00:00Z",
-"p": 268.6400146484375,
+"p": 269.260009765625,
 "src": "yahoo"
 },
 "ARM": {
 "at": "2026-12-31T19:00:00Z",
-"p": 170.5500030517578,
+"p": 170.40499877929688,
 "src": "yahoo"
 },
 "ASML": {
@@ -146,22 +146,22 @@
 },
 "AVGO": {
 "at": "2026-12-31T19:00:00Z",
-"p": 386.760009765625,
+"p": 387.67999267578125,
 "src": "yahoo"
 },
 "AXP": {
 "at": "2026-12-31T19:00:00Z",
-"p": 298.1700134277344,
+"p": 298.4100036621094,
 "src": "yahoo"
 },
 "AZN": {
 "at": "2026-12-31T19:00:00Z",
-"p": 174.82000732421875,
+"p": 174.92999267578125,
 "src": "yahoo"
 },
 "BA": {
 "at": "2026-12-31T19:00:00Z",
-"p": 158.32000732421875,
+"p": 158.42999267578125,
 "src": "yahoo"
 },
 "BABA": {
@@ -171,7 +171,7 @@
 },
 "BAC": {
 "at": "2026-12-31T19:00:00Z",
-"p": 46.334999084472656,
+"p": 46.3650016784668,
 "src": "yahoo"
 },
 "BAES": {
@@ -185,28 +185,28 @@
 "src": "yahoo"
 },
 "BEZVA": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 320.0,
 "src": "pse"
 },
 "BHP": {
 "at": "2026-12-31T19:00:00Z",
-"p": 75.61000061035156,
+"p": 75.69000244140625,
 "src": "yahoo"
 },
 "BIDU": {
 "at": "2026-12-31T19:00:00Z",
-"p": 57.41999816894531,
+"p": 57.52000045776367,
 "src": "yahoo"
 },
 "BKNG": {
 "at": "2026-12-31T19:00:00Z",
-"p": 144.52499389648438,
+"p": 144.78500366210938,
 "src": "yahoo"
 },
 "BLK": {
 "at": "2026-12-31T19:00:00Z",
-"p": 1104.31005859375,
+"p": 1104.1400146484375,
 "src": "yahoo"
 },
 "BMW": {
@@ -221,7 +221,7 @@
 },
 "BP": {
 "at": "2026-12-31T19:00:00Z",
-"p": 44.277801513671875,
+"p": 44.27000045776367,
 "src": "yahoo"
 },
 "BRENT": {
@@ -231,12 +231,12 @@
 },
 "BRKB": {
 "at": "2026-12-31T19:00:00Z",
-"p": 586.5150146484375,
+"p": 586.7899169921875,
 "src": "yahoo"
 },
 "BTC": {
 "at": "2026-12-31T19:00:00Z",
-"p": 49100.0,
+"p": 49060.01171875,
 "src": "yahoo"
 },
 "BYD": {
@@ -246,21 +246,21 @@
 },
 "C": {
 "at": "2026-12-31T19:00:00Z",
-"p": 109.375,
+"p": 109.41999816894531,
 "src": "yahoo"
 },
 "CAT": {
 "at": "2026-12-31T19:00:00Z",
-"p": 566.5147705078125,
+"p": 567.0499877929688,
 "src": "yahoo"
 },
 "CEZ": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 1279.0,
 "src": "pse"
 },
 "COLT": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 796.0,
 "src": "pse"
 },
@@ -271,22 +271,22 @@
 },
 "COST": {
 "at": "2026-12-31T19:00:00Z",
-"p": 1048.0050048828125,
+"p": 1049.449951171875,
 "src": "yahoo"
 },
 "CRM": {
 "at": "2026-12-31T19:00:00Z",
-"p": 151.8699951171875,
+"p": 151.7899932861328,
 "src": "yahoo"
 },
 "CRWD": {
 "at": "2026-12-31T19:00:00Z",
-"p": 267.92498779296875,
+"p": 268.6549987792969,
 "src": "yahoo"
 },
 "CSCO": {
 "at": "2026-12-31T19:00:00Z",
-"p": 134.10000610351562,
+"p": 134.27499389648438,
 "src": "yahoo"
 },
 "CSG": {
@@ -296,7 +296,7 @@
 },
 "CVX": {
 "at": "2026-12-31T19:00:00Z",
-"p": 214.5399932861328,
+"p": 214.50999450683594,
 "src": "yahoo"
 },
 "DAX": {
@@ -306,26 +306,26 @@
 },
 "DE": {
 "at": "2026-12-31T19:00:00Z",
-"p": 615.9550170898438,
+"p": 616.6400146484375,
 "src": "yahoo"
 },
 "DHR": {
 "at": "2026-12-31T19:00:00Z",
-"p": 235.36000061035156,
+"p": 235.5850067138672,
 "src": "yahoo"
 },
 "DJI": {
 "at": "2026-12-31T19:00:00Z",
-"p": 49379.078125,
+"p": 49406.19140625,
 "src": "yahoo"
 },
 "DOGE": {
 "at": "2026-12-31T19:00:00Z",
-"p": 0.045899998396635056,
+"p": 0.0458500012755394,
 "src": "yahoo"
 },
 "DSPW": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 397.5,
 "src": "pse"
 },
@@ -335,7 +335,7 @@
 "src": "yahoo"
 },
 "E4U": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 118.0,
 "src": "pse"
 },
@@ -345,27 +345,27 @@
 "src": "yahoo"
 },
 "ERSTE": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 2617.0,
 "src": "pse"
 },
 "ETH": {
 "at": "2026-12-31T19:00:00Z",
-"p": 1580.27001953125,
+"p": 1578.5899658203125,
 "src": "yahoo"
 },
 "FCX": {
 "at": "2026-12-31T19:00:00Z",
-"p": 56.369998931884766,
+"p": 56.5,
 "src": "yahoo"
 },
 "FILLAM": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 55.0,
 "src": "pse"
 },
 "FIXD": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 32.0,
 "src": "pse"
 },
@@ -376,16 +376,16 @@
 },
 "GD": {
 "at": "2026-12-31T19:00:00Z",
-"p": 379.0050048828125,
+"p": 378.8599853515625,
 "src": "yahoo"
 },
 "GE": {
 "at": "2026-12-31T19:00:00Z",
-"p": 339.2699890136719,
+"p": 338.95001220703125,
 "src": "yahoo"
 },
 "GEVOR": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 157.0,
 "src": "pse"
 },
@@ -396,32 +396,32 @@
 },
 "GOOGL": {
 "at": "2026-12-31T19:00:00Z",
-"p": 279.0400085449219,
+"p": 279.5400085449219,
 "src": "yahoo"
 },
 "GS": {
 "at": "2026-12-31T19:00:00Z",
-"p": 794.510009765625,
+"p": 794.625,
 "src": "yahoo"
 },
 "HARDW": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 8.8,
 "src": "pse"
 },
 "HDB": {
 "at": "2026-12-31T19:00:00Z",
-"p": 27.665000915527344,
+"p": 27.674999237060547,
 "src": "yahoo"
 },
 "HON": {
 "at": "2026-12-31T19:00:00Z",
-"p": 227.67999267578125,
+"p": 227.7100067138672,
 "src": "yahoo"
 },
 "HSBC": {
 "at": "2026-12-31T19:00:00Z",
-"p": 76.79000091552734,
+"p": 76.82279968261719,
 "src": "yahoo"
 },
 "HYNIX": {
@@ -436,22 +436,22 @@
 },
 "IBM": {
 "at": "2026-12-31T19:00:00Z",
-"p": 278.42999267578125,
+"p": 278.6300048828125,
 "src": "yahoo"
 },
 "INFY": {
 "at": "2026-12-31T19:00:00Z",
-"p": 11.840200424194336,
+"p": 11.850000381469727,
 "src": "yahoo"
 },
 "INTC": {
 "at": "2026-12-31T19:00:00Z",
-"p": 55.0,
+"p": 54.97460174560547,
 "src": "yahoo"
 },
 "ISRG": {
 "at": "2026-12-31T19:00:00Z",
-"p": 425.80999755859375,
+"p": 426.30999755859375,
 "src": "yahoo"
 },
 "ITX": {
@@ -461,16 +461,16 @@
 },
 "JNJ": {
 "at": "2026-12-31T19:00:00Z",
-"p": 256.3999938964844,
+"p": 256.56500244140625,
 "src": "yahoo"
 },
 "JPM": {
 "at": "2026-12-31T19:00:00Z",
-"p": 304.8599853515625,
+"p": 305.0257873535156,
 "src": "yahoo"
 },
 "KARO": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 130.0,
 "src": "pse"
 },
@@ -481,42 +481,42 @@
 },
 "KO": {
 "at": "2026-12-31T19:00:00Z",
-"p": 93.31500244140625,
+"p": 93.33000183105469,
 "src": "yahoo"
 },
 "KOFOL": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 503.0,
 "src": "pse"
 },
 "KOMB": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 1008.0,
 "src": "pse"
 },
 "LIN": {
 "at": "2026-12-31T19:00:00Z",
-"p": 499.93499755859375,
+"p": 500.1050109863281,
 "src": "yahoo"
 },
 "LLY": {
 "at": "2026-12-31T19:00:00Z",
-"p": 1325.14013671875,
+"p": 1326.25,
 "src": "yahoo"
 },
 "LMT": {
 "at": "2026-12-31T19:00:00Z",
-"p": 627.8599853515625,
+"p": 627.364990234375,
 "src": "yahoo"
 },
 "LRCX": {
 "at": "2026-12-31T19:00:00Z",
-"p": 171.25,
+"p": 171.5399932861328,
 "src": "yahoo"
 },
 "MA": {
 "at": "2026-12-31T19:00:00Z",
-"p": 665.5499877929688,
+"p": 665.4890747070312,
 "src": "yahoo"
 },
 "MBG": {
@@ -531,17 +531,17 @@
 },
 "MCD": {
 "at": "2026-12-31T19:00:00Z",
-"p": 287.17999267578125,
+"p": 287.3900146484375,
 "src": "yahoo"
 },
 "MCO": {
 "at": "2026-12-31T19:00:00Z",
-"p": 473.305908203125,
+"p": 473.1300048828125,
 "src": "yahoo"
 },
 "MDT": {
 "at": "2026-12-31T19:00:00Z",
-"p": 92.25499725341797,
+"p": 92.30999755859375,
 "src": "yahoo"
 },
 "MEITUAN": {
@@ -551,32 +551,32 @@
 },
 "META": {
 "at": "2026-12-31T19:00:00Z",
-"p": 696.3300170898438,
+"p": 696.8499755859375,
 "src": "yahoo"
 },
 "MONET": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 183.2,
 "src": "pse"
 },
 "MRK": {
 "at": "2026-12-31T19:00:00Z",
-"p": 136.7899932861328,
+"p": 136.8800048828125,
 "src": "yahoo"
 },
 "MS": {
 "at": "2026-12-31T19:00:00Z",
-"p": 162.6999969482422,
+"p": 162.7050018310547,
 "src": "yahoo"
 },
 "MSFT": {
 "at": "2026-12-31T19:00:00Z",
-"p": 455.0299072265625,
+"p": 455.44500732421875,
 "src": "yahoo"
 },
 "MU": {
 "at": "2026-12-31T19:00:00Z",
-"p": 679.3200073242188,
+"p": 678.9801025390625,
 "src": "yahoo"
 },
 "MUFG": {
@@ -596,7 +596,7 @@
 },
 "NDX": {
 "at": "2026-12-31T19:00:00Z",
-"p": 24368.158203125,
+"p": 24398.619140625,
 "src": "yahoo"
 },
 "NESN": {
@@ -606,7 +606,7 @@
 },
 "NFLX": {
 "at": "2026-12-31T19:00:00Z",
-"p": 61.85499954223633,
+"p": 61.92499923706055,
 "src": "yahoo"
 },
 "NINTENDO": {
@@ -621,37 +621,37 @@
 },
 "NKE": {
 "at": "2026-12-31T19:00:00Z",
-"p": 32.28499984741211,
+"p": 32.315101623535156,
 "src": "yahoo"
 },
 "NOC": {
 "at": "2026-12-31T19:00:00Z",
-"p": 583.0900268554688,
+"p": 582.5399780273438,
 "src": "yahoo"
 },
 "NOW": {
 "at": "2026-12-31T19:00:00Z",
-"p": 80.2249984741211,
+"p": 80.2300033569336,
 "src": "yahoo"
 },
 "NVDA": {
 "at": "2026-12-31T19:00:00Z",
-"p": 134.2449951171875,
+"p": 134.3000946044922,
 "src": "yahoo"
 },
 "NVO": {
 "at": "2026-12-31T19:00:00Z",
-"p": 39.439998626708984,
+"p": 39.494998931884766,
 "src": "yahoo"
 },
 "NVS": {
 "at": "2026-12-31T19:00:00Z",
-"p": 149.36500549316406,
+"p": 149.43499755859375,
 "src": "yahoo"
 },
 "ORCL": {
 "at": "2026-12-31T19:00:00Z",
-"p": 110.05999755859375,
+"p": 110.35009765625,
 "src": "yahoo"
 },
 "OREAL": {
@@ -666,62 +666,62 @@
 },
 "PANW": {
 "at": "2026-12-31T19:00:00Z",
-"p": 511.875,
+"p": 513.4600219726562,
 "src": "yahoo"
 },
 "PDD": {
 "at": "2026-12-31T19:00:00Z",
-"p": 86.16999816894531,
+"p": 86.2300033569336,
 "src": "yahoo"
 },
 "PEN": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 4.34,
 "src": "pse"
 },
 "PEP": {
 "at": "2026-12-31T19:00:00Z",
-"p": 139.0449981689453,
+"p": 139.02000427246094,
 "src": "yahoo"
 },
 "PFE": {
 "at": "2026-12-31T19:00:00Z",
-"p": 26.302600860595703,
+"p": 26.315000534057617,
 "src": "yahoo"
 },
 "PG": {
 "at": "2026-12-31T19:00:00Z",
-"p": 172.38499450683594,
+"p": 172.33999633789062,
 "src": "yahoo"
 },
 "PILUL": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 61.2,
 "src": "pse"
 },
 "PLTR": {
 "at": "2026-12-31T19:00:00Z",
-"p": 208.9199981689453,
+"p": 209.3800048828125,
 "src": "yahoo"
 },
 "PRABOS": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 246.0,
 "src": "pse"
 },
 "PRIMOCO": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 542.0,
 "src": "pse"
 },
 "QCOM": {
 "at": "2026-12-31T19:00:00Z",
-"p": 156.88999938964844,
+"p": 156.89999389648438,
 "src": "yahoo"
 },
 "RACE": {
 "at": "2026-12-31T19:00:00Z",
-"p": 406.82000732421875,
+"p": 407.3599853515625,
 "src": "yahoo"
 },
 "RHM": {
@@ -731,7 +731,7 @@
 },
 "RIO": {
 "at": "2026-12-31T19:00:00Z",
-"p": 77.71499633789062,
+"p": 77.7300033569336,
 "src": "yahoo"
 },
 "RMS": {
@@ -746,11 +746,11 @@
 },
 "RTX": {
 "at": "2026-12-31T19:00:00Z",
-"p": 206.7100067138672,
+"p": 206.47999572753906,
 "src": "yahoo"
 },
 "SABF": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 1140.0,
 "src": "pse"
 },
@@ -771,17 +771,17 @@
 },
 "SBUX": {
 "at": "2026-12-31T19:00:00Z",
-"p": 105.05000305175781,
+"p": 105.06999969482422,
 "src": "yahoo"
 },
 "SE": {
 "at": "2026-12-31T19:00:00Z",
-"p": 73.45999908447266,
+"p": 73.7249984741211,
 "src": "yahoo"
 },
 "SHEL": {
 "at": "2026-12-31T19:00:00Z",
-"p": 99.04000091552734,
+"p": 99.05999755859375,
 "src": "yahoo"
 },
 "SIE": {
@@ -796,12 +796,12 @@
 },
 "SNOW": {
 "at": "2026-12-31T19:00:00Z",
-"p": 309.4949951171875,
+"p": 310.94500732421875,
 "src": "yahoo"
 },
 "SNY": {
 "at": "2026-12-31T19:00:00Z",
-"p": 53.07500076293945,
+"p": 53.15999984741211,
 "src": "yahoo"
 },
 "SOFTBANK": {
@@ -811,7 +811,7 @@
 },
 "SOL": {
 "at": "2026-12-31T19:00:00Z",
-"p": 59.119998931884766,
+"p": 59.060001373291016,
 "src": "yahoo"
 },
 "SONY": {
@@ -821,12 +821,12 @@
 },
 "SPGI": {
 "at": "2026-12-31T19:00:00Z",
-"p": 465.6000061035156,
+"p": 465.45001220703125,
 "src": "yahoo"
 },
 "SPX": {
 "at": "2026-12-31T19:00:00Z",
-"p": 7238.8701171875,
+"p": 7244.39013671875,
 "src": "yahoo"
 },
 "SX5E": {
@@ -840,7 +840,7 @@
 "src": "yahoo"
 },
 "TABAK": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 16800.0,
 "src": "pse"
 },
@@ -855,58 +855,58 @@
 "src": "yahoo"
 },
 "TM": {
-"at": "2026-12-31T18:45:00Z",
-"p": 221.47999572753906,
+"at": "2026-12-31T19:00:00Z",
+"p": 221.7100067138672,
 "src": "yahoo"
 },
 "TMO": {
 "at": "2026-12-31T19:00:00Z",
-"p": 717.3099975585938,
+"p": 717.9199829101562,
 "src": "yahoo"
 },
 "TMUS": {
 "at": "2026-12-31T19:00:00Z",
-"p": 168.36000061035156,
+"p": 168.49000549316406,
 "src": "yahoo"
 },
 "TSLA": {
 "at": "2026-12-31T19:00:00Z",
-"p": 387.18499755859375,
+"p": 387.6700134277344,
 "src": "yahoo"
 },
 "TSM": {
 "at": "2026-12-31T19:00:00Z",
-"p": 337.55999755859375,
+"p": 337.69500732421875,
 "src": "yahoo"
 },
 "TTE": {
 "at": "2026-12-31T19:00:00Z",
-"p": 84.99500274658203,
+"p": 85.05000305175781,
 "src": "yahoo"
 },
 "TXN": {
 "at": "2026-12-31T19:00:00Z",
-"p": 281.7149963378906,
+"p": 281.7950134277344,
 "src": "yahoo"
 },
 "UBER": {
 "at": "2026-12-31T19:00:00Z",
-"p": 57.77000045776367,
+"p": 57.849998474121094,
 "src": "yahoo"
 },
 "UBS": {
 "at": "2026-12-31T19:00:00Z",
-"p": 43.30500030517578,
+"p": 43.34000015258789,
 "src": "yahoo"
 },
 "UL": {
 "at": "2026-12-31T19:00:00Z",
-"p": 64.08509826660156,
+"p": 64.12999725341797,
 "src": "yahoo"
 },
 "UNH": {
 "at": "2026-12-31T19:00:00Z",
-"p": 348.5299987792969,
+"p": 348.9200134277344,
 "src": "yahoo"
 },
 "UNIQLO": {
@@ -916,21 +916,21 @@
 },
 "UNP": {
 "at": "2026-12-31T19:00:00Z",
-"p": 288.2650146484375,
+"p": 288.2850036621094,
 "src": "yahoo"
 },
 "UPS": {
 "at": "2026-12-31T19:00:00Z",
-"p": 114.02999877929688,
+"p": 114.08999633789062,
 "src": "yahoo"
 },
 "V": {
 "at": "2026-12-31T19:00:00Z",
-"p": 434.80999755859375,
+"p": 434.67999267578125,
 "src": "yahoo"
 },
 "VIG": {
-"at": "2026-12-31T19:02:02Z",
+"at": "2026-12-31T19:12:01Z",
 "p": 2152.0,
 "src": "pse"
 },
@@ -941,17 +941,17 @@
 },
 "VZ": {
 "at": "2026-12-31T19:00:00Z",
-"p": 50.8650016784668,
+"p": 50.875,
 "src": "yahoo"
 },
 "WFC": {
 "at": "2026-12-31T19:00:00Z",
-"p": 77.75499725341797,
+"p": 77.73999786376953,
 "src": "yahoo"
 },
 "WMT": {
 "at": "2026-12-31T19:00:00Z",
-"p": 122.8499984741211,
+"p": 122.97000122070312,
 "src": "yahoo"
 },
 "WTI": {
@@ -966,22 +966,22 @@
 },
 "XOM": {
 "at": "2026-12-31T19:00:00Z",
-"p": 162.80999755859375,
+"p": 162.75,
 "src": "yahoo"
 },
 "XRP": {
 "at": "2026-12-31T19:00:00Z",
-"p": 0.7361000180244446,
+"p": 0.7347999811172485,
 "src": "yahoo"
 },
 "X_MRVL": {
 "at": "2026-12-31T19:00:00Z",
-"p": 154.4550018310547,
+"p": 154.6199951171875,
 "src": "yahoo"
 },
 "X_TTWO": {
 "at": "2026-12-31T19:00:00Z",
-"p": 203.47999572753906,
+"p": 203.91000366210938,
 "src": "yahoo"
 }
 },
