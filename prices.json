@@ -1,86 +1,86 @@
 {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "count": 180,
 "errors": [
 "pse missing ATOM",
 "GC=F@query1: HTTP 429 Too Many Requests\r\n",
 "GC=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq gc.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=gc.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f04407dd550>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq gc.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=gc.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f36d4c519a0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing GOLD (GC=F)",
 "SI=F@query1: HTTP 429 Too Many Requests\r\n",
 "SI=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq si.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=si.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f04407dc5c0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq si.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=si.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f36d4c531a0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing SILVER (SI=F)",
 "CL=F@query1: HTTP 429 Too Many Requests\r\n",
 "CL=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq cl.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cl.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f0444a16ba0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq cl.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cl.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f36d4c512e0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing WTI (CL=F)",
 "BZ=F@query1: HTTP 429 Too Many Requests\r\n",
 "BZ=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq cb.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cb.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f0444a17680>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq cb.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cb.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f36d4c245f0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing BRENT (BZ=F)",
 "NG=F@query1: HTTP 429 Too Many Requests\r\n",
 "NG=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq ng.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=ng.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f0444a14c80>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq ng.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=ng.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f36d4c24440>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing NATGAS (NG=F)",
 "HG=F@query1: HTTP 429 Too Many Requests\r\n",
 "HG=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq hg.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=hg.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f0444a15520>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq hg.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=hg.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f36d4c26b70>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing COPPER (HG=F)",
 "pse missing ATOM",
 "GC=F@query1: HTTP 429 Too Many Requests\r\n",
 "GC=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq gc.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=gc.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f04407dd550>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq gc.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=gc.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f36d4c519a0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing GOLD (GC=F)",
 "SI=F@query1: HTTP 429 Too Many Requests\r\n",
 "SI=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq si.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=si.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f04407dc5c0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq si.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=si.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f36d4c531a0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing SILVER (SI=F)",
 "CL=F@query1: HTTP 429 Too Many Requests\r\n",
 "CL=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq cl.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cl.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f0444a16ba0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq cl.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cl.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f36d4c512e0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing WTI (CL=F)",
 "BZ=F@query1: HTTP 429 Too Many Requests\r\n",
 "BZ=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq cb.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cb.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f0444a17680>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq cb.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=cb.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f36d4c245f0>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing BRENT (BZ=F)",
 "NG=F@query1: HTTP 429 Too Many Requests\r\n",
 "NG=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq ng.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=ng.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f0444a14c80>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq ng.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=ng.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f36d4c24440>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing NATGAS (NG=F)",
 "HG=F@query1: HTTP 429 Too Many Requests\r\n",
 "HG=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq hg.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=hg.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f0444a15520>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
+"stooq hg.f: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=hg.f&f=sd2t2c&h=&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f36d4c26b70>, 'Connection to stooq.com timed out. (connect timeout=15)'))",
 "yahoo missing COPPER (HG=F)"
 ],
 "fx": {
 "CHF": {
-"at": "2026-12-31T10:30:00Z",
-"p": 26.490890451945138
+"at": "2026-12-31T10:45:00Z",
+"p": 26.49075222660442
 },
 "EUR": {
-"at": "2026-12-31T10:30:00Z",
-"p": 24.47620022509868
+"at": "2026-12-31T10:45:00Z",
+"p": 24.47573778906801
 },
 "GBP": {
-"at": "2026-12-31T10:30:00Z",
-"p": 29.3640949547473
+"at": "2026-12-31T10:45:00Z",
+"p": 29.377608991939212
 },
 "HKD": {
-"at": "2026-12-31T10:30:00Z",
-"p": 2.944152778181453
+"at": "2026-12-31T10:45:00Z",
+"p": 2.945695184479933
 },
 "JPY": {
-"at": "2026-12-31T10:30:00Z",
-"p": 0.14205360887207122
+"at": "2026-12-31T10:45:00Z",
+"p": 0.14212796217518592
 },
 "KRW": {
-"at": "2026-12-31T10:30:00Z",
-"p": 0.01734483197335387
+"at": "2026-12-31T10:45:00Z",
+"p": 0.01735552265445242
 },
 "USD": {
-"at": "2026-12-31T10:30:00Z",
-"p": 23.08839988708496
+"at": "2026-12-31T10:45:00Z",
+"p": 23.100200653076172
 }
 },
 "quotes": {
@@ -110,8 +110,8 @@
 "src": "yahoo"
 },
 "AIR": {
-"at": "2026-12-31T10:15:00Z",
-"p": 208.5500030517578,
+"at": "2026-12-31T10:30:00Z",
+"p": 208.5,
 "src": "yahoo"
 },
 "ALV": {
@@ -140,8 +140,8 @@
 "src": "yahoo"
 },
 "ASML": {
-"at": "2026-12-31T10:15:00Z",
-"p": 1291.4000244140625,
+"at": "2026-12-31T10:30:00Z",
+"p": 1291.5999755859375,
 "src": "yahoo"
 },
 "AVGO": {
@@ -175,8 +175,8 @@
 "src": "yahoo"
 },
 "BAES": {
-"at": "2026-12-31T10:15:00Z",
-"p": 2167.0,
+"at": "2026-12-31T10:30:00Z",
+"p": 2165.0,
 "src": "yahoo"
 },
 "BAS": {
@@ -185,7 +185,7 @@
 "src": "yahoo"
 },
 "BEZVA": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 320.0,
 "src": "pse"
 },
@@ -215,8 +215,8 @@
 "src": "yahoo"
 },
 "BNP": {
-"at": "2026-12-31T10:15:00Z",
-"p": 96.55000305175781,
+"at": "2026-12-31T10:30:00Z",
+"p": 96.5199966430664,
 "src": "yahoo"
 },
 "BP": {
@@ -235,8 +235,8 @@
 "src": "yahoo"
 },
 "BTC": {
-"at": "2026-12-31T10:30:00Z",
-"p": 50918.69921875,
+"at": "2026-12-31T10:45:00Z",
+"p": 50918.48828125,
 "src": "yahoo"
 },
 "BYD": {
@@ -255,12 +255,12 @@
 "src": "yahoo"
 },
 "CEZ": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 1279.0,
 "src": "pse"
 },
 "COLT": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 796.0,
 "src": "pse"
 },
@@ -290,8 +290,8 @@
 "src": "yahoo"
 },
 "CSG": {
-"at": "2026-12-31T10:15:00Z",
-"p": 8.847999572753906,
+"at": "2026-12-31T10:30:00Z",
+"p": 8.807999610900879,
 "src": "yahoo"
 },
 "CVX": {
@@ -320,12 +320,12 @@
 "src": "yahoo"
 },
 "DOGE": {
-"at": "2026-12-31T10:30:00Z",
-"p": 0.04794999957084656,
+"at": "2026-12-31T10:45:00Z",
+"p": 0.04795999825000763,
 "src": "yahoo"
 },
 "DSPW": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 397.5,
 "src": "pse"
 },
@@ -335,7 +335,7 @@
 "src": "yahoo"
 },
 "E4U": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 118.0,
 "src": "pse"
 },
@@ -345,13 +345,13 @@
 "src": "yahoo"
 },
 "ERSTE": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 2617.0,
 "src": "pse"
 },
 "ETH": {
-"at": "2026-12-31T10:30:00Z",
-"p": 1633.1600341796875,
+"at": "2026-12-31T10:45:00Z",
+"p": 1632.9200439453125,
 "src": "yahoo"
 },
 "FCX": {
@@ -360,18 +360,18 @@
 "src": "yahoo"
 },
 "FILLAM": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 55.0,
 "src": "pse"
 },
 "FIXD": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 32.0,
 "src": "pse"
 },
 "FTSE": {
-"at": "2026-12-31T10:15:00Z",
-"p": 10954.349609375,
+"at": "2026-12-31T10:30:00Z",
+"p": 10949.6103515625,
 "src": "yahoo"
 },
 "GD": {
@@ -385,7 +385,7 @@
 "src": "yahoo"
 },
 "GEVOR": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 157.0,
 "src": "pse"
 },
@@ -405,7 +405,7 @@
 "src": "yahoo"
 },
 "HARDW": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 8.8,
 "src": "pse"
 },
@@ -455,7 +455,7 @@
 "src": "yahoo"
 },
 "ITX": {
-"at": "2026-12-31T10:15:00Z",
+"at": "2026-12-31T10:30:00Z",
 "p": 59.20000076293945,
 "src": "yahoo"
 },
@@ -470,7 +470,7 @@
 "src": "yahoo"
 },
 "KARO": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 130.0,
 "src": "pse"
 },
@@ -485,12 +485,12 @@
 "src": "yahoo"
 },
 "KOFOL": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 503.0,
 "src": "pse"
 },
 "KOMB": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 1008.0,
 "src": "pse"
 },
@@ -525,8 +525,8 @@
 "src": "yahoo"
 },
 "MC": {
-"at": "2026-12-31T10:15:00Z",
-"p": 365.04998779296875,
+"at": "2026-12-31T10:30:00Z",
+"p": 364.75,
 "src": "yahoo"
 },
 "MCD": {
@@ -555,7 +555,7 @@
 "src": "yahoo"
 },
 "MONET": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 183.2,
 "src": "pse"
 },
@@ -655,8 +655,8 @@
 "src": "yahoo"
 },
 "OREAL": {
-"at": "2026-12-31T10:15:00Z",
-"p": 450.70001220703125,
+"at": "2026-12-31T10:30:00Z",
+"p": 450.8500061035156,
 "src": "yahoo"
 },
 "P911": {
@@ -675,7 +675,7 @@
 "src": "yahoo"
 },
 "PEN": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 4.34,
 "src": "pse"
 },
@@ -695,7 +695,7 @@
 "src": "yahoo"
 },
 "PILUL": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 61.2,
 "src": "pse"
 },
@@ -705,12 +705,12 @@
 "src": "yahoo"
 },
 "PRABOS": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 246.0,
 "src": "pse"
 },
 "PRIMOCO": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 542.0,
 "src": "pse"
 },
@@ -735,8 +735,8 @@
 "src": "yahoo"
 },
 "RMS": {
-"at": "2026-12-31T10:15:00Z",
-"p": 1188.0,
+"at": "2026-12-31T10:30:00Z",
+"p": 1186.5,
 "src": "yahoo"
 },
 "ROG": {
@@ -750,13 +750,13 @@
 "src": "yahoo"
 },
 "SABF": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 1140.0,
 "src": "pse"
 },
 "SAF": {
-"at": "2026-12-31T10:15:00Z",
-"p": 326.1000061035156,
+"at": "2026-12-31T10:30:00Z",
+"p": 326.29998779296875,
 "src": "yahoo"
 },
 "SAMSUNG": {
@@ -810,7 +810,7 @@
 "src": "yahoo"
 },
 "SOL": {
-"at": "2026-12-31T10:30:00Z",
+"at": "2026-12-31T10:45:00Z",
 "p": 60.779998779296875,
 "src": "yahoo"
 },
@@ -840,7 +840,7 @@
 "src": "yahoo"
 },
 "TABAK": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 16800.0,
 "src": "pse"
 },
@@ -930,7 +930,7 @@
 "src": "yahoo"
 },
 "VIG": {
-"at": "2026-12-31T10:41:04Z",
+"at": "2026-12-31T10:51:05Z",
 "p": 2152.0,
 "src": "pse"
 },
@@ -970,8 +970,8 @@
 "src": "yahoo"
 },
 "XRP": {
-"at": "2026-12-31T10:30:00Z",
-"p": 0.7578999996185303,
+"at": "2026-12-31T10:45:00Z",
+"p": 0.7555999755859375,
 "src": "yahoo"
 },
 "X_MRVL": {
