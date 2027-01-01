@@ -1,5 +1,5 @@
 {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "count": 180,
 "errors": [
 "pse missing ATOM",
@@ -7,10 +7,6 @@
 "GC=F@query2: HTTP 429 Too Many Requests\r\n",
 "stooq gc.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
 "yahoo missing GOLD (GC=F)",
-"SI=F@query1: HTTP 429 Too Many Requests\r\n",
-"SI=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq si.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
-"yahoo missing SILVER (SI=F)",
 "CL=F@query1: HTTP 429 Too Many Requests\r\n",
 "CL=F@query2: HTTP 429 Too Many Requests\r\n",
 "stooq cl.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
@@ -32,10 +28,6 @@
 "GC=F@query2: HTTP 429 Too Many Requests\r\n",
 "stooq gc.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
 "yahoo missing GOLD (GC=F)",
-"SI=F@query1: HTTP 429 Too Many Requests\r\n",
-"SI=F@query2: HTTP 429 Too Many Requests\r\n",
-"stooq si.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
-"yahoo missing SILVER (SI=F)",
 "CL=F@query1: HTTP 429 Too Many Requests\r\n",
 "CL=F@query2: HTTP 429 Too Many Requests\r\n",
 "stooq cl.f: 404 '<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t'",
@@ -185,7 +177,7 @@
 "src": "yahoo"
 },
 "BEZVA": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 320.0,
 "src": "pse"
 },
@@ -236,7 +228,7 @@
 },
 "BTC": {
 "at": "2027-01-01T00:00:00Z",
-"p": 49328.8203125,
+"p": 49342.078125,
 "src": "yahoo"
 },
 "BYD": {
@@ -255,12 +247,12 @@
 "src": "yahoo"
 },
 "CEZ": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 1279.0,
 "src": "pse"
 },
 "COLT": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 796.0,
 "src": "pse"
 },
@@ -321,11 +313,11 @@
 },
 "DOGE": {
 "at": "2027-01-01T00:00:00Z",
-"p": 0.046059999614953995,
+"p": 0.04613000154495239,
 "src": "yahoo"
 },
 "DSPW": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 397.5,
 "src": "pse"
 },
@@ -335,7 +327,7 @@
 "src": "yahoo"
 },
 "E4U": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 118.0,
 "src": "pse"
 },
@@ -345,13 +337,13 @@
 "src": "yahoo"
 },
 "ERSTE": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 2617.0,
 "src": "pse"
 },
 "ETH": {
 "at": "2027-01-01T00:00:00Z",
-"p": 1598.22998046875,
+"p": 1600.81005859375,
 "src": "yahoo"
 },
 "FCX": {
@@ -360,12 +352,12 @@
 "src": "yahoo"
 },
 "FILLAM": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 55.0,
 "src": "pse"
 },
 "FIXD": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 32.0,
 "src": "pse"
 },
@@ -385,7 +377,7 @@
 "src": "yahoo"
 },
 "GEVOR": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 157.0,
 "src": "pse"
 },
@@ -405,7 +397,7 @@
 "src": "yahoo"
 },
 "HARDW": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 8.8,
 "src": "pse"
 },
@@ -470,7 +462,7 @@
 "src": "yahoo"
 },
 "KARO": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 130.0,
 "src": "pse"
 },
@@ -485,12 +477,12 @@
 "src": "yahoo"
 },
 "KOFOL": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 503.0,
 "src": "pse"
 },
 "KOMB": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 1008.0,
 "src": "pse"
 },
@@ -555,7 +547,7 @@
 "src": "yahoo"
 },
 "MONET": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 183.2,
 "src": "pse"
 },
@@ -675,7 +667,7 @@
 "src": "yahoo"
 },
 "PEN": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 4.34,
 "src": "pse"
 },
@@ -695,7 +687,7 @@
 "src": "yahoo"
 },
 "PILUL": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 61.2,
 "src": "pse"
 },
@@ -705,12 +697,12 @@
 "src": "yahoo"
 },
 "PRABOS": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 246.0,
 "src": "pse"
 },
 "PRIMOCO": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 542.0,
 "src": "pse"
 },
@@ -750,7 +742,7 @@
 "src": "yahoo"
 },
 "SABF": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 1140.0,
 "src": "pse"
 },
@@ -811,7 +803,7 @@
 },
 "SOL": {
 "at": "2027-01-01T00:00:00Z",
-"p": 59.720001220703125,
+"p": 59.900001525878906,
 "src": "yahoo"
 },
 "SONY": {
@@ -840,7 +832,7 @@
 "src": "yahoo"
 },
 "TABAK": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 16800.0,
 "src": "pse"
 },
@@ -930,7 +922,7 @@
 "src": "yahoo"
 },
 "VIG": {
-"at": "2027-01-01T00:02:27Z",
+"at": "2027-01-01T00:12:28Z",
 "p": 2152.0,
 "src": "pse"
 },
@@ -971,7 +963,7 @@
 },
 "XRP": {
 "at": "2027-01-01T00:00:00Z",
-"p": 0.7389000058174133,
+"p": 0.739799976348877,
 "src": "yahoo"
 },
 "X_MRVL": {
